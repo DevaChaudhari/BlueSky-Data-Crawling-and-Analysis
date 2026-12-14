@@ -6,6 +6,14 @@ Connects to BlueSky social media API to collect 250 posts each for keywords: cli
 
 ---
 
+## 🏗️ Architecture
+
+![BlueSky Data Crawling and Analysis architecture](docs/architecture.png)
+
+Collects 750 BlueSky posts for three keywords, stores them as JSON, then cleans the text and clusters it with K-Means.
+
+---
+
 ## 📂 Project Structure
 
 ```
